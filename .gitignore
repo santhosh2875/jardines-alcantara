@@ -1,0 +1,15 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Internal maker's files and raw client material - NOT for publication
+guide.html
+guide-*.html
+plan-references/
+README.md
+README.internal.md

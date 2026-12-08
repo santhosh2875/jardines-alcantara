@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jardines de Alcántara | Five brand-new villas in San Pedro de Alcántara</title>
+  <meta name="description" content="Five brand-new villas in the heart of San Pedro de Alcántara. Choose a villa on the site plan and walk every floor, room by room.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a3529">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <a class="logo" href="#hero" aria-label="Jardines de Alcántara, back to the top"><img src="assets/logo.png" alt="Jardines de Alcántara" width="900" height="417"></a>
+    <nav class="nav" id="nav" aria-label="Parts of the page"></nav>
+    <a class="btn line top-cta" href="#contact" id="visit"></a>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" data-view="house">
+      <!-- the house: move over a floor and click it -->
+      <div class="hv hv-house" id="viewHouse">
+        <div class="hero-stage" id="heroStage">
+          <div class="hero-pic" id="heroPic">
+            <img id="heroA" alt="" class="on"><img id="heroB" alt="">
+            <svg id="heroSvg" viewBox="0 0 2000 1342" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <div class="shot-tags" id="heroTags"></div>
+          </div>
+          <div class="hero-shade" aria-hidden="true"></div>
+        </div>
+        <button class="hv-back" id="houseBack" type="button"></button>
+        <div class="hero-copy">
+          <p class="eyebrow light" id="heroPlace"></p>
+          <h1><img src="assets/logo.png" alt="Jardines de Alcántara" width="900" height="417"></h1>
+          <p class="hero-text" id="heroText"></p>
+          <p class="from" id="heroFrom"></p>
+          <a class="btn solid" href="#contact" id="heroCta"></a>
+        </div>
+        <aside class="hero-pick" id="heroPick" aria-label="Explore the villa">
+          <p class="eyebrow light" id="heroPickTitle"></p>
+          <div class="hero-villa"><b id="heroVillaName"></b><span id="heroVillaMeta"></span><a id="heroAll" href="#choose"></a></div>
+          <p class="hero-hint" id="heroHint"></p>
+          <ol class="hero-floors" id="heroFloors"></ol>
+        </aside>
+      </div>
+
+      <!-- one floor: a dot on every room -->
+      <div class="hv hv-floor" id="viewFloor">
+        <div class="fp-stage" id="planStage">
+          <div class="fp-move" id="planMove">
+            <img id="planImg" alt="">
+            <div class="fp-dots" id="dots"></div>
+          </div>
+        </div>
+        <button class="hv-back" id="floorBack" type="button" data-go="house"></button>
+        <div class="hv-title"><small id="floorVilla"></small><b id="floorName"></b><span id="floorHint"></span></div>
+        <p class="fp-note" id="floorNote"></p>
+      </div>
+
+      <!-- a room and its pictures -->
+      <div class="hv hv-room" id="viewRoom">
+        <div class="pic-bg" id="rvBg" aria-hidden="true"></div>
+        <img id="rvA" alt="" class="on"><img id="rvB" alt="">
+        <button class="hv-back" id="rvBack" type="button" data-go="floor"></button>
+        <div class="rv-copy"><div class="rv-thumbs" id="rvThumbs"></div><b id="rvName"></b><span id="rvSize"></span><small id="rvNote"></small></div>
+        <button class="arrow prev" id="rvPrev" type="button" aria-label="Previous picture">←</button>
+        <button class="arrow next" id="rvNext" type="button" aria-label="Next picture">→</button>
+        <p class="count" id="rvCount"></p>
+      </div>
+    </section>
+
+    <section class="choose" id="choose">
+      <div class="wrap choose-grid">
+        <div class="choose-head">
+          <p class="eyebrow light" id="chEyebrow"></p>
+          <h2 id="chTitle"></h2>
+          <p class="lede" id="chText"></p>
+        </div>
+        <div class="aerial-pic" id="aerialPic">
+          <img src="assets/stage/aerial.webp" alt="The five villas seen from above" width="2000" height="1619" loading="lazy">
+          <svg id="aerialSvg" viewBox="0 0 2000 1619" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div class="site-pins" id="aerialPins"></div>
+          <p class="aerial-hint" id="aerialHint"></p>
+        </div>
+        <ol class="choose-list" id="chooseList"></ol>
+      </div>
+    </section>
+
+    <section class="welcome" id="welcome">
+      <div class="wrap two-col">
+        <div class="copy">
+          <p class="eyebrow" id="welEyebrow"></p>
+          <h2 id="welTitle"></h2>
+          <div id="welText"></div>
+          <dl class="facts" id="welFacts"></dl>
+          <p class="from dark" id="welFrom"></p>
+          <button class="btn dark" type="button" id="welButton" data-gate="brochure"></button>
+        </div>
+        <div class="wel-pics" id="welPics"></div>
+      </div>
+    </section>
+
+    <section class="location" id="location">
+      <div class="wrap two-col flip">
+        <figure class="loc-pic"><img id="locPic" alt="Jardines de Alcántara from above" loading="lazy"></figure>
+        <div class="copy">
+          <p class="eyebrow light" id="locEyebrow"></p>
+          <h2 id="locTitle"></h2>
+          <div class="tabs light" id="locTabs" role="tablist"></div>
+          <div class="loc-panel" id="locPanel"></div>
+          <a class="btn line" id="locButton" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="villas" id="villas">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow" id="vilEyebrow"></p>
+          <h2 id="vilTitle"></h2>
+        </header>
+        <div class="tabs" id="vilTabs" role="tablist"></div>
+        <div class="villa-grid">
+          <figure class="villa-pic"><img id="vilA" alt="" class="on"><img id="vilB" alt=""><figcaption id="vilCap"></figcaption></figure>
+          <div class="villa-data">
+            <h3 id="vilName"></h3>
+            <dl class="table" id="vilTable"></dl>
+            <div class="villa-btns">
+              <button class="btn dark" type="button" id="vilExplore"></button>
+              <button class="btn ghost" type="button" id="vilPlans" data-gate="plans"></button>
+              <button class="btn ghost" type="button" id="vilBrochure" data-gate="brochure"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ext" id="ext">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow" id="extEyebrow"></p>
+          <h2 id="extTitle"></h2>
+          <p class="lede" id="extText"></p>
+        </header>
+        <div class="tabs" id="extTabs" role="tablist"></div>
+        <div class="ext-stage" id="extStage">
+          <div class="pic-bg" id="extBg" aria-hidden="true"></div>
+          <img id="extA" alt="" class="on"><img id="extB" alt="">
+          <div class="ext-copy"><h3 id="extName"></h3><p id="extTabText"></p></div>
+          <button class="arrow prev" id="extPrev" type="button" aria-label="Previous picture">←</button>
+          <button class="arrow next" id="extNext" type="button" aria-label="Next picture">→</button>
+          <p class="count" id="extCount"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow" id="galEyebrow"></p>
+          <h2 id="galTitle"></h2>
+        </header>
+        <div class="tabs" id="galTabs" role="tablist"></div>
+        <div class="gal-grid" id="galGrid"></div>
+        <button class="btn ghost gal-more" id="galMore" type="button" hidden></button>
+      </div>
+    </section>
+
+    <section class="map" id="map">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow light" id="mapEyebrow"></p>
+          <h2 id="mapTitle"></h2>
+          <p class="lede" id="mapText"></p>
+          <a class="btn line" id="mapButton" target="_blank" rel="noopener"></a>
+        </header>
+        <figure class="map-pic"><img src="assets/map.webp" alt="Map of the coast: Guadalmina, San Pedro Alcántara, Nueva Andalucía, Puerto Banús, Puente Romano and Marbella" loading="lazy" width="2400" height="1218"></figure>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap two-col">
+        <div class="copy">
+          <p class="eyebrow" id="conEyebrow"></p>
+          <h2 id="conTitle"></h2>
+          <p class="lede" id="conText"></p>
+          <p class="con-lines"><a id="conPhone"></a><a id="conMail"></a><span id="conOffice"></span></p>
+          <dl class="con-facts" id="conFacts"></dl>
+        </div>
+        <form class="form" id="form" novalidate>
+          <div class="two"><label><span id="fFirst"></span><input name="first" type="text" autocomplete="off"></label><label><span id="fLast"></span><input name="last" type="text" autocomplete="off"></label></div>
+          <div class="two"><label><span id="fEmail"></span><input name="email" type="email" autocomplete="off"></label><label><span id="fPhone"></span><input name="phone" type="tel" autocomplete="off"></label></div>
+          <div class="two"><label><span id="fWho"></span><select name="who" id="fWhoSel"></select></label><label><span id="fVilla"></span><select name="villa" id="fVillaSel"></select></label></div>
+          <label class="check"><input name="gdpr" type="checkbox"><span id="fGdpr"></span></label>
+          <button class="btn dark" type="submit" id="fButton"></button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <a class="logo" href="#hero"><img src="assets/logo.png" alt="Jardines de Alcántara" width="900" height="417" loading="lazy"></a>
+      <nav class="foot-nav" id="footNav" aria-label="Footer"></nav>
+      <p class="foot-lines"><a id="footPhone"></a><a id="footMail"></a></p>
+    </div>
+    <p class="foot-rights">© <a id="footAgent" target="_blank" rel="noopener"></a>. <span id="footRights"></span></p>
+    <p class="foot-demo" id="footDemo"></p>
+  </footer>
+
+  <div class="modal" id="gate" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+      <button class="modal-x" type="button" data-close aria-label="Close">×</button>
+      <p class="eyebrow" id="gateEyebrow"></p>
+      <h3 id="gateTitle"></h3>
+      <p id="gateText"></p>
+      <form id="gateForm" novalidate>
+        <label><span>Name</span><input name="name" type="text" autocomplete="off"></label>
+        <label><span>Email</span><input name="email" type="email" autocomplete="off"></label>
+        <button class="btn dark" type="submit" id="gateButton"></button>
+        <p class="form-msg" id="gateMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="lightbox" id="light" hidden>
+    <button class="modal-x" type="button" data-close aria-label="Close">×</button>
+    <img id="lightImg" alt="">
+    <button class="arrow prev" id="lightPrev" type="button" aria-label="Previous picture">←</button>
+    <button class="arrow next" id="lightNext" type="button" aria-label="Next picture">→</button>
+    <p class="count" id="lightCount"></p>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="rooms.js"></script>
+  <script src="stage.js"></script>
+  <script src="app.js"></script>
+  <script src="demo.js"></script>
+  <script src="demo-steps.js"></script>
+</body>
+</html>
